@@ -58,7 +58,7 @@ The mechanism of subjectivation is the mechanism whereby a being "extracts from 
 
 [^24]: Deleuze, *Empiricism and Subjectivity*, 86.
 
-In the terms of the previous chapter, polytheism posits the "*continuous existence*" of the passions as the activity of the gods and theism posits the "*distinct existence*" of objects and the world as the "Unique" as such.[^25] Together, these confusions of causality disclose the fundamental confusion of the imagination that Deleuze, in the present chapter, names a "pure function." Polytheism, then, is the rule of *belief* that "infer[s] one part of nature from another," and theism the rule of *invention* that "distinguish[es] powers" and "constitute[s] functional totalities"---a "dual system of extensive rules" that is indeed the "dual power of subjectivity."[^26]
+In the terms of the previous chapter, polytheism posits the "*continuous existence*" of the passions as the activity of the gods and theism posits the "*distinct existence*" of objects and the world as the "Unique" as such.[^25] Together, these confusions of causality disclose the fundamental confusion of the imagination that Deleuze, in the present chapter, names a "pure function." Polytheism, then, is the rule of *invention* that "distinguish[es] powers" and "constitute[s] functional totalities", and theism is the rule of *belief* that "infer[s] one part of nature from another"---a "dual system of extensive rules" that is indeed the "dual power of subjectivity."[^26]
 
 [^25]: Deleuze, *Empiricism and Subjectivity*, 78.
 [^26]: Deleuze, *Empiricism and Subjectivity*, 86, 75, 86.
