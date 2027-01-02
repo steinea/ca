@@ -12,7 +12,7 @@ The mind is a delirium, because the given is delirium: *it is* according to the 
 [^1]: Gilles Deleuze, *Empiricism and Subjectivity: An Essay on Hume's Theory of Human Nature*, 1953, trans. Constantin V. Boundas (New York, NY: Columbia University Press, 1991), 23.
 [^2]: Deleuze, *Empiricism and Subjectivity*, 90.
 [^3]: Jan Christoph Westerhoff, "Nāgārjuna," *Stanford Encyclopedia of Philosophy*, June 8, 2018, <https://plato.stanford.edu/archives/fall2021/entries/nagarjuna/>, and Bret W. Davis, "The Kyoto School," *Stanford Encyclopedia of Philosophy*, December 9, 2023, <https://plato.stanford.edu/entries/kyoto-school/>.
-[^4]: Karen Bard, *Meeting the Universe Halfway: Quantum Physics and the Entanglement of Matter and Meaning* (Durham, NC: Duke University Press, 2007), 139.
+[^4]: Karen Barad, *Meeting the Universe Halfway: Quantum Physics and the Entanglement of Matter and Meaning* (Durham, NC: Duke University Press, 2007), 139.
 [^5]: Deleuze, *Empiricism and Subjectivity*, 90.
 
 Sense *is* irreducibly differential, ineluctably hyphenated, always already sense *of*.[^6] Sense is the rule of *pure difference*, the moment of contact, double sensation, touching and being touched.[^7] Sense is primary signification, a *system of differences without positive terms*.[^8]

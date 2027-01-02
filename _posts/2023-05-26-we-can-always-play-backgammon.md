@@ -64,7 +64,7 @@ The three principles of association---"contiguity, resemblance, and causality"--
 
 [^23]: Deleuze, *Empiricism and Subjectivity*, 28.
 [^24]: Deleuze, *Empiricism and Subjectivity*, 28.
-[^25]: On insistence, compare Jacques Lacan, "The Insistence of the Letter in the Unconscious," 1957, in *Ecrits*, trans. Bruce Fink (New York, NY: W.W. Norton & Company, 2006). On proof, compare Merleau-Ponty, *Phenomenology of Perception*.
+[^25]: On insistence, compare Jacques Lacan, "The Instance of the Letter in the Unconscious," 1957, in *Ecrits*, 412-441, trans. Bruce Fink (New York, NY: W.W. Norton & Company, 2006). On proof, compare Merleau-Ponty, *Phenomenology of Perception*.
 [^26]: Deleuze, *Empiricism and Subjectivity*, 30.
 [^27]: Deleuze, *Empiricism and Subjectivity*, 30.
 
